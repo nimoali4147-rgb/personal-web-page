@@ -57,10 +57,8 @@ form.addEventListener("submit", function (e) {
 
     const name = document.getElementById("name").value;
     const dob = document.getElementById("dob").value;
-
     const age = calculateAge(dob);
 
-    // Save to localStorage
     localStorage.setItem("userName", name);
     localStorage.setItem("userDOB", dob);
 
@@ -69,7 +67,7 @@ form.addEventListener("submit", function (e) {
     alert("✅ Your information has been saved successfully!");
 });
 
-// Load saved data
+
 const savedName = localStorage.getItem("userName");
 const savedDOB = localStorage.getItem("userDOB");
 
@@ -78,12 +76,9 @@ if (savedName && savedDOB) {
     displayUser(savedName, age);
 }
 
-// Daily Motivation Quotes
 const quotesDiv = document.getElementById("quotes");
 for (let i = 0; i < 5; i++) {
-    quotesDiv.innerHTML += `
-        <p class="ml-20 mt-4 text-lg text-blue-900">
+    quotesDiv.innerHTML += (`<p class="ml-20 mt-4 text-lg text-blue-900">
             ⭐ Believe in yourself and never give up!
-        </p>
-    `;
-}
+        </p>`);
+        }
