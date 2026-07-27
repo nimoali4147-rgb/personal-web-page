@@ -10,82 +10,88 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
-<body class="bg-blue-50">
+<body>
 
 
-    <h1 class="bg-purple-950 h-60 text-center text-5xl text-white py-6 font-extrabold">Personal Webpage</h1>
+    <div class="bg-purple-800 w-250 h-400 rounded-xl mb-50  ml-50 mt-40 ">
 
-    <!--hero section-->
-    <div class="bg-white shadow-xl rounded-lg  w-317 h-114 -mt-30 ml-15 ">
-        <h2 class="ml-50 py-6 text-blue-950 font-bold text-xl">
-            <i class="fa-solid fa-user px-2"></i>
-            User Information
-        </h2>
-        <p class="ml-50 -mt-4 text-blue-950 font-regulr">Please enter your name and age below.</p>
-
-
-        <form id="userForm">
-            <h2 class="ml-50 mt-5 font-bold text-2xl text-blue-950 ">Name</h2>
-            <i class="fa-solid fa-user ml-53 text-3xl text-blue-900  mt-4"></i>
-            <div class="ml-63 -mt-9">
-                <input type="text" id="name" placeholder="John Doe" required
-                    class="w-190 h-13 border-2 border-gray-300 rounded-lg px-4 focus:outline-none focus:border-purple-500">
-            </div>
-            <h2 class="ml-50 mt-5 font-bold text-2xl text-blue-950 ">Age</h2>
-            <i class="fa-solid fa-calendar-days ml-53 text-3xl text-blue-900  mt-4"></i>
-            <div class="ml-63 -mt-9">
-                <input type="date" id="dob" placeholder="Enter your age" required
-                    class="w-190 h-13 border-2 border-gray-300 rounded-lg px-4 focus:outline-none focus:border-purple-500">
-            </div>
-
-            <button type="submit" class="bg-blue-800 border-2 border-blue-400 w-190 h-13 rounded-xl text-white text-xl font-bold ml-63 mt-12">
-                <i class="fa-solid  fa-floppy-disk px-2"></i>
-                Save my Information</button>
-
-        </form>
-    </div>
-
-<section>
-    <div class="bg-white shadow-xl rounded-xl w-317 h-100 p-10 ml-15 mt-30 flex gap-10">
-
-        <!-- Avatar -->
-        <div class="w-40 h-40 mt-20 ml-30 rounded-full border-4 border-blue-900 overflow-hidden">
-            <img src="images.jpg" alt="Avatar" class="w-full h-full object-cover">
-        </div>
-
-        <!-- Results -->
-        <div>
-            <h1 class="items-center text-purple-900 font-bold text-4xl p-2 -mt-8 ml-30">
-                <i class="fa-solid fa-user  text-3xl text-purple-900  mt-4"></i>
-                Personal Result</h1>
-            <hr class="border-2 text-purple-900 -ml-80 w-295 ">
-            <h2 id="greeting"  class="text-xl text-blue-950 font-bold py-10"></h2>
-            <p id="welcomeMessage"   class="text-blue-950 -mt-10 ml-2"></p><br>
-            <hr class="mb-2 border-2 border-purple-900">
-            <p id="ageResult"   class="text-blue-950 font-bold -mt-2 ml-10">
-                 <i class="fa-solid fa-cake-candles  text-xl text-pink-700  mt-4"></i></p>
-                 <hr class="mt-5 border-2 border-purple-900">
-            <p id="monthResult"   class="text-blue-950 font-bold ml-10 mt-2">
-                 <i class="fa-solid fa-user text-xl text-sky-600  mt-4"></i></p>
-                 <hr class="mb-2 mt-5 border-2 border-purple-900">
-            <p id="adultResult"   class="mt-4 ml-10 text-green-700 font-bold"></p>
-        </div>
-
-    </div>
-</section>
-
-<section>
-    <section class="bg-white shadow-xl rounded-xl mt-20 w-317 mb-40 ml-15 h-110">
-    <h2 class="ml-20 py-6 text-yellow-700 font-bold text-3xl">
-        <i class="fa-solid fa-star text-yellow-600"></i>
-        Daily Motivation</h2>
-<hr class="border-2 border-yellow-600 w-302 ml-6">
-
-
-    <div id="quotes"></div>
+        <h1 class="text-center text-5xl text-white pt-12 font-extrabold">Personal Webpage</h1>
        
+        <div class="bg-white shadow-xl rounded-lg  w-220 h-114 mt-10 ml-15 ">
 
-<script src="script.js"></script>
+            <h2 class="ml-50 py-6 text-blue-950 font-bold text-xl">
+                <i class="fa-solid fa-user px-2"></i>
+                User Information
+            </h2>
+            <p class="ml-50 -mt-4 text-blue-950 font-regulr">Please enter your name and age below.</p>
+
+
+            <form id="userForm">
+                <h2 class="ml-50 mt-5 font-bold text-2xl text-blue-950 ">Name</h2>
+                <i class="fa-solid fa-user ml-53 text-3xl text-blue-900  mt-4"></i>
+                <div class="ml-63 -mt-9">
+                    <input type="text" id="name" placeholder="John Doe" required
+                        class="w-130 h-13 border-2 border-gray-300 rounded-lg px-4 focus:outline-none focus:border-purple-500">
+                </div>
+                <h2 class="ml-50 mt-5 font-bold text-2xl text-blue-950 ">Age</h2>
+                <i class="fa-solid fa-calendar-days ml-53 text-3xl text-blue-900  mt-4"></i>
+                <div class="ml-63 -mt-9">
+                    <input type="date" id="dob" placeholder="Enter your age" required
+                        class="w-130 h-13 border-2 border-gray-300 rounded-lg px-4 focus:outline-none focus:border-purple-500">
+                </div>
+
+                <button type="submit"
+                    class="bg-blue-800 border-2 border-blue-400 w-130 h-13 rounded-xl text-white text-xl font-bold ml-63 mt-12">
+                    <i class="fa-solid  fa-floppy-disk px-2"></i>
+                    Save my Information</button>
+
+            </form>
+        </div>
+
+        <section>
+            <div class="bg-white shadow-xl rounded-xl w-220 h-100 p-10 ml-15 mt-10 flex gap-10">
+
+             
+                <div class="w-40 h-40 mt-20 ml-30 rounded-full border-4 border-blue-900 overflow-hidden">
+                    <img src="images.jpg" alt="Avatar" class="w-full h-full object-cover">
+                </div>
+
+                <div>
+                    <h1 class="items-center text-purple-900 font-bold text-4xl p-2 -mt-8 ">
+                        <i class="fa-solid fa-user  text-3xl text-purple-900  mt-4"></i>
+                        Personal Result
+                    </h1>
+                    <hr class="border-2 text-purple-900 -ml-80 w-200 ">
+                    <h2 id="greeting" class="text-xl text-blue-950 font-bold py-10"></h2>
+                    <p id="welcomeMessage" class="text-blue-950 -mt-10 ml-2"></p><br>
+                    <hr class="mb-2 border-2 border-purple-900">
+                    <p id="ageResult" class="text-blue-950 font-bold -mt-2 ml-10">
+                        <i class="fa-solid fa-cake-candles  text-xl text-pink-700  mt-4"></i>
+                    </p>
+                    <hr class="mt-5 border-2 border-purple-900">
+                    <p id="monthResult" class="text-blue-950 font-bold ml-10 mt-2">
+                        <i class="fa-solid fa-user text-xl text-sky-600  mt-4"></i>
+                    </p>
+                    <hr class="mb-2 mt-5 border-2 border-purple-900">
+                    <p id="adultResult" class="mt-4 ml-10 text-green-700 font-bold"></p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <section class="bg-white shadow-xl rounded-xl mt-10 w-220 mb-40 ml-15 h-110">
+                <h2 class="ml-20 py-6 text-yellow-700 font-bold text-3xl">
+                    <i class="fa-solid fa-star text-yellow-600"></i>
+                    Daily Motivation
+                </h2>
+                <hr class="border-2 border-yellow-600 w-200 ml-6">
+
+
+                <div id="quotes"></div>
+
+    </div>
+    <script src="script.js"></script>
 </body>
 
 </html>

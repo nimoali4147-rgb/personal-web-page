@@ -1,19 +1,19 @@
 // Function to calculate age from DOB
 const form = document.getElementById("userForm");
 function calculateAge(dob) {
-    const birthDate = new Date(dob);
-    const today = new Date();
+    const birthYear = new Date(dob);
+    const currentYear = new Date();
 
-    let age = today.getFullYear() - birthDate.getFullYear();
+    let age = currentYear.getFullYear() - birthYear.getFullYear();
 
-    const monthDifference = today.getMonth() - birthDate.getMonth();
+    const monthDifference = currentYear.getMonth() - birthYear.getMonth();
 
     if (
         monthDifference < 0 ||
         (monthDifference === 0 &&
-            today.getDate() < birthDate.getDate())
+            currentYear.getDate() < birthYear.getDate())
     ) {
-        age--;
+        age;
     }
 
     return age;
